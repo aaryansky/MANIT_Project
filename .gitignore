@@ -1,0 +1,18 @@
+# Ignore the virtual environment
+.venv/
+venv/
+env/
+
+# Ignore the massive dataset
+data/
+mhealth_yolo_dataset/
+
+# Ignore model weights if they are >50MB (Optional, but recommended)
+*.pth
+*.pt
+*.pkl
+runs/
+
+# Ignore Python/Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
